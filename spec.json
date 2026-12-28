@@ -1,0 +1,67 @@
+{
+ "code": "00040",
+ "diff": "medium",
+ "brand": "问卷猫",
+ "brand_en": "SurveyCat",
+ "desc": "在线问卷与表单收集",
+ "desc_en": "online surveys and form collection",
+ "topic": "「问卷猫」在线问卷与表单收集 SaaS 的落地页——三档套餐月付/年付切换、FAQ 折叠、试用申请表单",
+ "keywords": [
+  "问卷猫",
+  "在线问卷",
+  "表单收集"
+ ],
+ "plans": [
+  [
+   "starter",
+   "入门版",
+   "Starter",
+   0
+  ],
+  [
+   "team",
+   "团队版",
+   "Team",
+   1900
+  ],
+  [
+   "business",
+   "企业版",
+   "Business",
+   4900
+  ]
+ ],
+ "discount_bp": 8500,
+ "quota_labels": [
+  "问卷",
+  "月回收答卷",
+  "存储(GB)",
+  "协作成员"
+ ],
+ "quota_vals": [
+  [
+   "1",
+   "100",
+   "1",
+   "1"
+  ],
+  [
+   "20",
+   "5000",
+   "20",
+   "5"
+  ],
+  [
+   "不限",
+   "50000",
+   "200",
+   "20"
+  ]
+ ],
+ "pid": "8319",
+ "scene": "saas",
+ "sums_skip_prefix": [
+  "docs/"
+ ],
+ "sums_skip_note": "docs/ 是每次运行都会重写的日志与由日志生成的验收说明，进 zip 供人看但不进 SHA256SUMS（否则买家跑一遍测试校验和必 mismatch）"
+}
